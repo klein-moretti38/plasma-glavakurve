@@ -1,0 +1,17 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Shuaib"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "GLava and Kurve inspired PipeWire/CAVA audio visualizer tuned for Arch Linux and Intel graphics",
+        "Icon": "audio-spectrum",
+        "Id": "com.shuaib.glavakurve",
+        "Name": "GLavaKurve Visualizer",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=GLavaKurve On-Demand CAVA PipeWire Bridge
+After=pipewire.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/glavakurve-bridge.py
+Restart=on-failure
+RestartSec=2
+Nice=5
+
+[Install]
+WantedBy=default.target
